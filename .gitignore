@@ -1,0 +1,148 @@
+# OSX
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+yarn.lock
+package-lock.json
+
+# Expo
+.expo/
+.expo-shared/
+dist/
+
+# React Native
+.expo
+__generated__
+
+# Android
+android/.gradle/
+android/app/build/
+android/build/
+android/gradle/
+android/gradlew
+android/gradlew.bat
+android/.idea/
+android/local.properties
+*.apk
+*.aab
+*.keystore
+!debug.keystore
+
+# iOS
+ios/build/
+ios/Pods/
+ios/*.xcworkspace
+ios/*.xcuserdata
+ios/*.xcuserdatad
+ios/DerivedData/
+*.ipa
+*.dSYM.zip
+*.dSYM
+ios/.xcode.env.local
+
+# Fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots
+fastlane/test_output
+
+# Bundle artifacts
+*.jsbundle
+
+# CocoaPods
+ios/Pods/
+Podfile.lock
+
+# Firebase
+# Keep these commented - DO NOT commit your actual config files
+# But DO commit the example/template versions
+google-services.json
+GoogleService-Info.plist
+.firebaserc
+firebase-debug.log
+firestore-debug.log
+database-debug.log
+hosting-debug.log
+ui-debug.log
+
+# Environment variables
+.env
+.env.local
+.env.production
+.env.development
+.env.*.local
+
+# Testing
+coverage/
+.nyc_output
+
+# Debug
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+*.sublime-project
+*.sublime-workspace
+
+# Misc
+*.log
+*.pid
+*.seed
+*.pid.lock
+
+# Temporary files
+tmp/
+temp/
+
+# Buck
+buck-out/
+.buckconfig.local
+.buckd/
+
+# Watchman
+.watchmanconfig
+
+# Metro
+.metro-health-check*
+
+# Gradle
+.gradle/
+build/
+
+# Local configuration
+local.properties
+
+# Android Studio
+*.iml
+.gradle
+.idea
+captures/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
